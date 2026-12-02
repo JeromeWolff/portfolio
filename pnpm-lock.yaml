@@ -192,8 +192,8 @@ importers:
         specifier: ^11.0.22
         version: 11.0.22(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))(supports-color@10.2.2)
       '@lucide/astro':
-        specifier: ^1.82.0
-        version: 1.82.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^1.83.0
+        version: 1.83.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))
       '@playwright/test':
         specifier: ^1.65.1
         version: 1.65.1
@@ -853,8 +853,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/astro@1.82.0':
-    resolution: {integrity: sha512-Pgyqa07B4/RAehVO4tNNFmoD2OvSj0XjbsJLncl0JYWnCqfhPMR2Ko6RE44c91zX+YnAcYOp36shhPr7DbUUBA==}
+  '@lucide/astro@1.83.0':
+    resolution: {integrity: sha512-+iFxPtw7cpkX6LDPMDFGMhquMS6wr5Hcc8pnGMcqUkPD8buEAOV+aGIAAiR2HDbNRF+siK2kBr9ZCeYxlubDMg==}
     peerDependencies:
       astro: ^4 || ^5 || ^6 || ^7
 
@@ -4491,7 +4491,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/astro@1.82.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))':
+  '@lucide/astro@1.83.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       astro: 7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1)
 
