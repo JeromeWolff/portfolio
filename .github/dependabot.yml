@@ -1,70 +1,70 @@
 version: 2
 updates:
-  - package-ecosystem: "npm"
-    directory: "/"
-    target-branch: "develop"
+  - package-ecosystem: 'npm'
+    directory: '/'
+    target-branch: 'develop'
     schedule:
-      interval: "daily"
-      time: "04:00"
-      timezone: "Europe/Berlin"
+      interval: 'daily'
+      time: '04:00'
+      timezone: 'Europe/Berlin'
     groups:
       astro:
         patterns:
-          - "astro"
-          - "@astrojs/*"
-          - "astro-*"
-          - "prettier-plugin-astro"
-          - "eslint-plugin-astro"
-          - "@lucide/astro"
+          - 'astro'
+          - '@astrojs/*'
+          - 'astro-*'
+          - 'prettier-plugin-astro'
+          - 'eslint-plugin-astro'
+          - '@lucide/astro'
       tailwind:
         patterns:
-          - "tailwindcss"
-          - "@tailwindcss/*"
+          - 'tailwindcss'
+          - '@tailwindcss/*'
       fonts:
         patterns:
-          - "@fontsource/*"
-          - "@fontsource-variable/*"
+          - '@fontsource/*'
+          - '@fontsource-variable/*'
       vercel:
         patterns:
-          - "@vercel/*"
+          - '@vercel/*'
       testing:
         patterns:
-          - "vitest"
-          - "@vitest/*"
-          - "@playwright/test"
+          - 'vitest'
+          - '@vitest/*'
+          - '@playwright/test'
       eslint:
         patterns:
-          - "eslint"
-          - "eslint-*"
-          - "@typescript-eslint/*"
+          - 'eslint'
+          - 'eslint-*'
+          - '@typescript-eslint/*'
       oxc:
         patterns:
-          - "oxlint"
-          - "oxfmt"
+          - 'oxlint'
+          - 'oxfmt'
       stylelint:
         patterns:
-          - "stylelint"
-          - "stylelint-*"
+          - 'stylelint'
+          - 'stylelint-*'
       git-hooks:
         patterns:
-          - "husky"
-          - "lint-staged"
+          - 'husky'
+          - 'lint-staged'
       typescript:
         patterns:
-          - "typescript"
-          - "@types/*"
+          - 'typescript'
+          - '@types/*'
       minor-and-patch:
         update-types:
-          - "minor"
-          - "patch"
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    target-branch: "develop"
+          - 'minor'
+          - 'patch'
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    target-branch: 'develop'
     schedule:
-      interval: "daily"
-      time: "04:00"
-      timezone: "Europe/Berlin"
+      interval: 'daily'
+      time: '04:00'
+      timezone: 'Europe/Berlin'
     groups:
       github-actions:
         patterns:
-          - "*"
+          - '*'
