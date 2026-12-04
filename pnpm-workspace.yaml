@@ -13,3 +13,8 @@ minimumReleaseAgeExclude:
   - '@typescript-eslint/types@8.64.0'
   - '@typescript-eslint/typescript-estree@8.64.0'
   - '@typescript-eslint/visitor-keys@8.64.0'
+overrides:
+  'minimatch@<4.2.5': ^4.2.5
+  'tar@<8.0.2': ^8.0.2
+  'path-to-regexp@>=4.0.0 <6.3.0': ^6.3.0
+  'cross-spawn@>=7.0.0 <7.1.1': ^7.1.1
