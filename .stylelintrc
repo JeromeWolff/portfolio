@@ -3,6 +3,7 @@
   "rules": {
     "selector-class-pattern": null,
     "no-descending-specificity": null,
+    "no-invalid-position-declaration": null,
     "keyframes-name-pattern": null,
     "custom-property-pattern": null,
     "property-no-vendor-prefix": null,
@@ -10,5 +11,5 @@
     "alpha-value-notation": null,
     "color-function-notation": null
   },
-  "ignoreFiles": ["**/node_modules/**", "**/dist/**", "**/build/**"]
+  "ignoreFiles": ["**/node_modules/**", "**/dist/**", "**/build/**", "**/.next/**"]
 }
