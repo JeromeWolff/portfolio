@@ -26,9 +26,3 @@ export const siteConfig = {
   url: process.env.PUBLIC_SITE_URL ?? 'https://www.jeromewolff.de',
   email: 'hello@jeromewolff.de',
 } as const;
-
-/**
- * Postal address for the legal notice, one entry per line. While this is empty, /legal-notice
- * returns 404 and the footer does not link to it.
- */
-export const legalAddress: readonly string[] = [];

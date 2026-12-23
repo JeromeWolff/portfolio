@@ -1,6 +1,4 @@
-import Link from 'next/link';
-
-import { legalAddress, siteConfig } from '@/config/site';
+import { siteConfig } from '@/config/site';
 import { socialLinks } from '@/config/social';
 import { currentYear } from '@/lib/current-year';
 
@@ -40,14 +38,6 @@ export function Footer() {
             </a>
             .
           </p>
-          {legalAddress.length > 0 ? (
-            <Link href="/legal-notice" className="text-on-dark hover:underline">
-              Legal notice
-            </Link>
-          ) : (
-            // Keeps the column widths until the link is available.
-            <span aria-hidden="true" className="w-[84px] max-lg:hidden" />
-          )}
         </div>
       </div>
     </footer>
