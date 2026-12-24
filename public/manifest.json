@@ -1,5 +1,5 @@
 {
-  "background_color": "#0a0e17",
+  "background_color": "#edf0f4",
   "description": "Full Stack Developer and CTO. Portfolio, projects, experience.",
   "display": "standalone",
   "icons": [
@@ -10,5 +10,5 @@
   "name": "Jerome Wolff — Full Stack Developer",
   "short_name": "Jerome Wolff",
   "start_url": ".",
-  "theme_color": "#0a0e17"
+  "theme_color": "#edf0f4"
 }
