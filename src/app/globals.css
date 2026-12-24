@@ -19,7 +19,6 @@
   --font-sans: var(--font-plex-sans), system-ui, sans-serif;
 }
 
-/* Text styles from the Figma file. The larger ones shrink between 1440px and 1024px. */
 @utility type-display {
   font:
     800 2.875rem/0.98 var(--font-archivo),

@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest';
 
 import { formatPeriods, formatPeriodsShort, toBar, yearsThrough } from './timeline';
 
-// The design draws 2020 to 2026 on a track of 770px.
 const px = (percent: number) => (percent / 100) * 770;
 
 describe('toBar', () => {
