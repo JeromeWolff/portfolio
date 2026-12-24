@@ -59,7 +59,6 @@ const links = [
 </header>
 
 <script>
-  // Toggle a hairline under the header once the page has scrolled.
   const bar = document.querySelector<HTMLElement>('[data-header-bar]');
   const onScroll = () => {
     if (!bar) return;
@@ -68,7 +67,6 @@ const links = [
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // Scroll-spy: mark the nav link for the section currently in view.
   const navLinks = new Map<string, HTMLElement>();
   document
     .querySelectorAll<HTMLElement>('[data-navlink]')

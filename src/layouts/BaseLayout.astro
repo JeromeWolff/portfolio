@@ -37,7 +37,6 @@ const { bodyClass, lang = 'en' } = Astro.props;
     <Analytics />
 
     <script>
-      // Subtle, one-shot reveal. Honors reduced-motion by never observing.
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const items = document.querySelectorAll<HTMLElement>('[data-reveal]');
       if (prefersReduced || !('IntersectionObserver' in window)) {

@@ -19,7 +19,6 @@ const rows = [
   { label: 'What it taught me', kind: 'prose' as const, text: study.lessons },
 ];
 
-// Tone-aware token names so the same markup works on paper and on the ink plate.
 const t = plate
   ? {
       head: 'text-plate-ink',
@@ -44,7 +43,6 @@ const metaFirst = !reversed;
 ---
 
 <article class="grid grid-cols-12 gap-x-8 gap-y-10" data-reveal>
-  <!-- Meta / diagram column -->
   <div
     class:list={[
       'col-span-12 md:col-span-4',
@@ -94,7 +92,6 @@ const metaFirst = !reversed;
     </ul>
   </div>
 
-  <!-- Narrative column -->
   <div
     class:list={[
       'col-span-12 md:col-span-7',

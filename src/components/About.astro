@@ -27,7 +27,6 @@ const [lead, ...body] = paragraphs;
 
   <div class="mx-auto mt-12 max-w-6xl px-5 sm:px-8 md:mt-16">
     <div class="grid grid-cols-12 gap-x-8 gap-y-12">
-      <!-- Narrative -->
       <div class="col-span-12 md:col-span-6 md:col-start-3" data-reveal>
         <p class="text-xl leading-relaxed text-ink">{lead}</p>
         {body.map((para) => (
@@ -35,7 +34,6 @@ const [lead, ...body] = paragraphs;
         ))}
       </div>
 
-      <!-- Field notes -->
       <aside
         class="col-span-12 md:col-span-3 md:col-start-10"
         data-reveal

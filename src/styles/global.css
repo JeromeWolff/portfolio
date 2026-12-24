@@ -1,38 +1,26 @@
 @import 'tailwindcss';
 
 @theme {
-  /* === Surfaces — warm putty / drafting paper, not cream === */
   --color-paper: #e7e2d6;
   --color-paper-raised: #f0ece2;
   --color-paper-sunken: #ded7c8;
-
-  /* === Ink — warm near-black, plus graphite for hierarchy === */
   --color-ink: #1b1a17;
   --color-graphite: #57524a;
   --color-subtle: #7a746a;
-
-  /* === Rules — hairlines drawn on paper === */
   --color-rule: #cbc4b4;
   --color-rule-strong: #b1a993;
-
-  /* === Signal — one flat drafting blue, used sparingly === */
   --color-accent: #294b8f;
   --color-accent-bright: #3a63b8;
-
-  /* === On the inverted ink plate === */
   --color-plate: #1b1a17;
   --color-plate-2: #23211c;
   --color-plate-rule: #3a382f;
   --color-plate-ink: #e7e2d6;
   --color-plate-graphite: #a29b8c;
-
-  /* === Type roles === */
   --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
   --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', 'SFMono-Regular', consolas, monospace;
 }
 
-/* === Base === */
 *,
 *::before,
 *::after {
@@ -41,8 +29,6 @@
 
 html {
   scroll-behavior: smooth;
-
-  /* room for the sticky header when jumping to anchors */
   scroll-padding-top: 5rem;
   -webkit-text-size-adjust: 100%;
 }
@@ -102,9 +88,6 @@ button:focus-visible,
   border-radius: 1px;
 }
 
-/* === Type utilities === */
-
-/* The "data" voice — monospace labels, coordinates, spec rows */
 .mono-label {
   font-family: var(--font-mono);
   font-size: 0.72rem;
@@ -120,7 +103,6 @@ button:focus-visible,
   letter-spacing: -0.01em;
 }
 
-/* A drawn-in underline for text links — micro-interaction, not decoration */
 .link-draw {
   background-image: linear-gradient(currentcolor, currentcolor);
   background-position: 0 100%;
@@ -135,12 +117,10 @@ button:focus-visible,
   background-size: 100% 1px;
 }
 
-/* Accent inline link */
 .link-accent {
   color: var(--color-accent);
 }
 
-/* The single bold typographic mark — a scaled accent underline */
 .hl-underline {
   background-image: linear-gradient(var(--color-accent), var(--color-accent));
   background-repeat: no-repeat;
@@ -149,9 +129,6 @@ button:focus-visible,
   padding-bottom: 0.04em;
 }
 
-/* === Signature: the margin ledger === */
-
-/* A ruled index number set in the left margin, aligned to each section head. */
 .ledger-mark {
   font-family: var(--font-mono);
   font-size: 0.72rem;
@@ -160,7 +137,6 @@ button:focus-visible,
   text-transform: uppercase;
 }
 
-/* Hairline rule that reads as a drafted line */
 .rule-h {
   height: 1px;
   background: var(--color-rule);
@@ -168,7 +144,6 @@ button:focus-visible,
   margin: 0;
 }
 
-/* === Scroll reveal — subtle, opt-out via reduced motion === */
 [data-reveal] {
   opacity: 0;
   transform: translateY(12px);
@@ -183,7 +158,6 @@ button:focus-visible,
   transform: none;
 }
 
-/* === Skip link === */
 .skip-link {
   position: absolute;
   top: -100px;
