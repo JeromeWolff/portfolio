@@ -27,4 +27,7 @@ yarn-error.log*
 
 .env
 .vercel
-.astro
+.next
+next-env.d.ts
+*.tsbuildinfo
+playwright-report

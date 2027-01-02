@@ -8,22 +8,17 @@ updates:
       time: '04:00'
       timezone: 'Europe/Berlin'
     groups:
-      astro:
+      next:
         patterns:
-          - 'astro'
-          - '@astrojs/*'
-          - 'astro-*'
-          - 'prettier-plugin-astro'
-          - 'eslint-plugin-astro'
-          - '@lucide/astro'
+          - 'next'
+          - 'react'
+          - 'react-dom'
+          - '@types/react'
+          - '@types/react-dom'
       tailwind:
         patterns:
           - 'tailwindcss'
           - '@tailwindcss/*'
-      fonts:
-        patterns:
-          - '@fontsource/*'
-          - '@fontsource-variable/*'
       vercel:
         patterns:
           - '@vercel/*'
@@ -32,11 +27,6 @@ updates:
           - 'vitest'
           - '@vitest/*'
           - '@playwright/test'
-      eslint:
-        patterns:
-          - 'eslint'
-          - 'eslint-*'
-          - '@typescript-eslint/*'
       oxc:
         patterns:
           - 'oxlint'
@@ -58,7 +48,7 @@ updates:
           - 'minor'
           - 'patch'
     ignore:
-      # `astro check` does not support TypeScript 7; lift this once it does.
+      # Next.js type checking has not been tried with TypeScript 7 here yet.
       - dependency-name: 'typescript'
         update-types:
           - 'version-update:semver-major'

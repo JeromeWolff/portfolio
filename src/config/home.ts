@@ -1,13 +1,23 @@
-export const skillsConfig = {
-  categories: [
+export const heroConfig = {
+  title: 'I build the backends that carry millions of users.',
+  lead: "I'm Jerome, a systems engineer in Bremerhaven. I develop applications at SEfA and lead engineering as CTO at Shabo Group. Before that I built game frameworks for a network with 4.4M+ registered players.",
+  cta: { label: 'See the work', href: '/#work' },
+} as const;
+
+export const workConfig = {
+  title: "Four systems I've lived inside",
+  lead: 'What they were, what made them hard, and what came out of it.',
+} as const;
+
+export const stackConfig = {
+  title: 'Tools I actually reach for',
+  groups: [
     {
       title: 'Languages',
-      icon: 'Languages',
       items: ['Java', 'Kotlin', 'TypeScript', 'JavaScript', 'C#', 'Rust', 'Python'],
     },
     {
       title: 'Backend',
-      icon: 'SquareCode',
       items: [
         'Spring Boot',
         'Spring Cloud',
@@ -21,7 +31,6 @@ export const skillsConfig = {
     },
     {
       title: 'DevOps & Cloud',
-      icon: 'Cloud',
       items: [
         'Docker',
         'Kubernetes',
@@ -35,7 +44,6 @@ export const skillsConfig = {
     },
     {
       title: 'Data & Messaging',
-      icon: 'Database',
       items: [
         'PostgreSQL',
         'MySQL',
@@ -49,7 +57,6 @@ export const skillsConfig = {
     },
     {
       title: 'Frontend & Mobile',
-      icon: 'Smartphone',
       items: ['React', 'React Native', 'Angular', 'Astro', 'Flutter', 'HTML/CSS'],
     },
   ],
